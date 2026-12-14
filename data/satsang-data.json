@@ -1,7 +1,29 @@
 {
-  "revision": 3,
+  "revision": 4,
   "starterSeeded": true,
   "posts": [
+    {
+      "id": "post-1797249297753-itw8g1",
+      "title": "Nisarga discourse",
+      "titleTelugu": "Nisarga discourse",
+      "description": "",
+      "content": "",
+      "type": "pdf",
+      "category": "sri-nisargadatta-maharaj",
+      "author": "",
+      "tags": [],
+      "mediaUrl": "/uploads/NDM_Telugu-1797249269971-416226810.pdf",
+      "fileSize": "0.78 MB",
+      "language": "both",
+      "isFeatured": true,
+      "isDailyInspiration": false,
+      "status": "published",
+      "publishDate": "2026-12-14",
+      "viewsCount": 0,
+      "favoritesCount": 0,
+      "createdAt": "2026-12-14T11:54:57.753Z",
+      "updatedAt": "2026-12-14T11:54:57.753Z"
+    },
     {
       "id": "post-1795693958949-pmqr9m",
       "title": "siddha mangala stotram",
@@ -81,7 +103,7 @@
       "isDailyInspiration": false,
       "status": "published",
       "publishDate": "2026-01-02",
-      "viewsCount": 2,
+      "viewsCount": 4,
       "favoritesCount": 0,
       "createdAt": "2026-01-02T06:00:00.000Z",
       "updatedAt": "2026-01-02T06:00:00.000Z"
@@ -338,5 +360,5 @@
   "deletedCategoryIds": {},
   "adminUsername": "admin",
   "adminPasswordHash": "52796daf436b19d5b5f420e1b7813408e299e8cfde2fe83322249597f38722bf",
-  "updatedAt": "2026-11-26T11:54:37.440Z"
+  "updatedAt": "2026-12-14T11:54:57.754Z"
 }
